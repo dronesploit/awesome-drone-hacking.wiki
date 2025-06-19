@@ -1,1 +1,1 @@
-Welcome to the awesome-drone-hacking wiki!
+The only Wiki page provides the generation script ([`make.sh`](https://github.com/dronesploit/awesome-drone-hacking/wiki/REAME-Generation-Script)) for making the README from Zotero (requires access to the Group Library named *Drone Hacking* managed by [dhondta](https://github.com/dhondta)).
